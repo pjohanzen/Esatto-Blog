@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Esatto Journal | Custom Suits & Style Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Logo adjustment for dark logo on light header if needed, 
+           but we are using white logo on white header? 
+           Original site header had transparent bg then scrolled. 
+           We set header bg to white in css. We might need a dark logo or filter. */
+        .logo-img {
+            filter: invert(1) brightness(0.2); /* Make white logo dark for white header */
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <!-- Using the logo from the sibling folder -->
+                <img src="../Essato Customs/Essato Customs/essato whitelogo.png" alt="Essato Custom" class="logo-img" style="height: auto; width: 140px;">
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="https://esattocustom.com/" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Journal</a></li>
+                <li class="nav-item"><a href="https://esattocustom.com/about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="https://esattocustom.com/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1594938298603-c8148c47e356?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>The Esatto Journal</h1>
+            <p>Insights on bespoke tailoring, fabric guides, and the art of dressing well.</p>
+        </div>
+    </section>
+
+    <!-- Blog Grid Section -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card">
+                    <div class="blog-image-wrapper">
+                        <span class="blog-category">Style Guide</span>
+                        <img src="https://images.unsplash.com/photo-1593032465175-d81201479608?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Suit Fabric Guide" class="blog-image">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Oct 12, 2023</span>
+                            <span><i class="far fa-user"></i> Brandon</span>
+                        </div>
+                        <h2 class="blog-title"><a href="understanding-suit-fabrics.html">Understanding Suit Fabrics: Super 100s to Super 180s</a></h2>
+                        <p class="blog-excerpt">Navigating the world of wool grades can be confusing. We break down what the numbers mean and how to choose the right fabric for your lifestyle.</p>
+                        <a href="understanding-suit-fabrics.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card">
+                    <div class="blog-image-wrapper">
+                        <span class="blog-category">Fitting</span>
+                        <img src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tailoring Fitting" class="blog-image">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Sep 28, 2023</span>
+                            <span><i class="far fa-user"></i> Brandon</span>
+                        </div>
+                        <h2 class="blog-title"><a href="anatomy-of-a-perfect-fit.html">The Anatomy of a Perfect Fit</a></h2>
+                        <p class="blog-excerpt">Why "off-the-rack" never quite feels right. A deep dive into shoulder expression, sleeve pitch, and the nuances of a bespoke fit.</p>
+                        <a href="anatomy-of-a-perfect-fit.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card">
+                    <div class="blog-image-wrapper">
+                        <span class="blog-category">Trends</span>
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Business Casual" class="blog-image">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Sep 15, 2023</span>
+                            <span><i class="far fa-user"></i> Maria</span>
+                        </div>
+                        <h2 class="blog-title"><a href="elevating-business-casual.html">Elevating Business Casual</a></h2>
+                        <p class="blog-excerpt">How to maintain elegance without a tie. The definitive guide to looking sharp in a modern office environment.</p>
+                        <a href="elevating-business-casual.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+
+            </div>
+            
+            <div style="text-align: center; margin-top: 5rem;">
+                <a href="#" class="btn">Load More Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section" style="background-color: var(--gray-color);">
+        <div class="container" style="text-align: center; max-width: 800px;">
+            <h2 style="margin-bottom: 1rem;">Join the Gentleman's Circle</h2>
+            <p style="margin-bottom: 2rem;">Subscribe to our newsletter for exclusive style tips, new fabric arrivals, and event invitations.</p>
+            <form style="display: flex; gap: 10px; max-width: 500px; margin: 0 auto; flex-wrap: wrap;">
+                <input type="email" placeholder="Your Email Address" style="flex: 1; padding: 15px; border: 1px solid #ddd; min-width: 250px;">
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Esatto</h4>
+                    <p>Providing premium custom clothing solutions with a focus on fit, quality, and personal service. Experience the difference of bespoke.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://esattocustom.com/">Home</a></li>
+                        <li><a href="#">Journal</a></li>
+                        <li><a href="https://esattocustom.com/about.html">About Us</a></li>
+                        <li><a href="https://esattocustom.com/pricing.html">Pricing</a></li>
+                        <li><a href="https://esattocustom.com/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">info@esattocustom.com</a></li>
+                        <li><a href="#">(801) 123-4567</a></li>
+                        <li><a href="#">Layton, Utah</a></li>
+                    </ul>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Esatto Custom Clothing. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
